@@ -23,3 +23,7 @@ El repositorio no contiene el código de la aplicación ni datos de usuarios.
 
 ## Contacto
 Privacidad, soporte legal y eliminación de cuenta: [vorancorporation@gmail.com](mailto:vorancorporation@gmail.com).
+
+## Actualización editorial · 7 de diciembre de 2026
+
+Las políticas `privacidad.html` y `privacy.html` se prepararon a partir de las fuentes ES/EN de la versión 1.1 del repositorio privado, con aclaraciones sobre disponibilidad por tienda. `PRIVACIDAD.md` y `PRIVACY.en.md` son sus fuentes editoriales. La revisión legal, la operación del buzón, la retención y la correspondencia con la APK final de Amazon siguen pendientes. No se ha certificado el cumplimiento ni activado Pages desde esta actualización. Activar Settings → Pages → Deploy from a branch → main → /(root) y verificar HTTPS y las rutas antes de utilizar en Amazon. No exponer el repositorio de código.
